@@ -22,7 +22,9 @@
 
 <br>
 
-<img src="./assets/banner.gif" width="100%" alt="Anime Profile Banner"/>
+<img src="./makima1.gif" width="100%" alt="Makima Banner"/>
+
+<br>
 
 <sub>「 現実はプログラムできる 」 — Reality is programmable.</sub>
 
@@ -38,7 +40,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 👾 EKA // エカ
+<h3>👾 EKA // エカ</h3>
 
 <pre>
 Username: jiekam
@@ -63,7 +65,9 @@ just to understand how they work.</p>
 </td>
 <td width="50%" align="center" valign="middle">
 
-<img src="./assets/character.gif" width="100%" />
+<!-- CHARACTER GIF SLOT -->
+
+<img src="./excalibur.gif" width="100%" alt="Character Showcase"/>
 
 <br><br>
 
@@ -152,24 +156,21 @@ just to understand how they work.</p>
 | Creative Experiments | Side Quest | `ACTIVE` |
 | Mastering Everything | Hidden Quest | `∞` |
 
-<!-- ═══════════════ ARTWORK ═══════════════ -->
+<!-- ═══════════════ MEDIA SHOWCASE ═══════════════ -->
 
-### `04` ── ARTWORK SHOWCASE
+### `04` ── MEDIA SHOWCASE
 
 <div align="center">
 
-<table>
-<tr>
-<td width="75%" align="center">
-<img src="./assets/artwork-main.gif" width="100%" alt="Main Artwork"/>
-</td>
-<td width="25%" align="center">
-<img src="./assets/artwork-side.gif" width="100%" alt="Side Artwork"/>
-</td>
-</tr>
-</table>
+<img src="./makima2-left.gif" width="72%" alt="Makima — Left Panel"/><img src="./makima2-right.gif" width="24%" alt="Makima — Right Panel"/>
 
-<sub>✦ PERSONAL COLLECTION // MEMORY FRAGMENT 001 ✦</sub>
+<br><br>
+
+<sub>「 チェンソーマン 」 — Chainsaw Man</sub>
+
+<br>
+
+<sub>All artwork belongs to its respective creators.</sub>
 
 </div>
 
@@ -192,6 +193,8 @@ just to understand how they work.</p>
 <div align="center">
 
 <img width="90%" src="https://streak-stats.demolab.com/?user=jiekam&hide_border=true&background=0D1117&ring=EF4444&fire=F87171&currStreakLabel=F87171&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
+
+<br><br>
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jiekam&theme=github_dark" />
 
