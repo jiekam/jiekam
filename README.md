@@ -156,23 +156,23 @@ just to understand how they work.</p>
 | Creative Experiments | Side Quest | `ACTIVE` |
 | Mastering Everything | Hidden Quest | `∞` |
 
+
 <!-- ═══════════════ MEDIA SHOWCASE ═══════════════ -->
 
 ### `04` ── MEDIA SHOWCASE
 
 <div align="center">
 
-<img src="./makima2-left.gif" width="72%" alt="Makima — Left Panel"/><img src="./makima2-right.gif" width="24%" alt="Makima — Right Panel"/>
-
-<br><br>
-
-<sub>「 チェンソーマン 」 — Chainsaw Man</sub>
+<img src="./makima2-left.gif" width="69%" alt="Makima — Left Panel"/>&nbsp;&nbsp;&nbsp;<img src="./makima2-right.gif" width="23%" alt="Makima — Right Panel"/>
 
 <br>
+
+<sub>「 チェンソーマン 」 — Chainsaw Man</sub>
 
 <sub>All artwork belongs to its respective creators.</sub>
 
 </div>
+
 
 <!-- ═══════════════ STATISTICS ═══════════════ -->
 
@@ -186,19 +186,25 @@ just to understand how they work.</p>
 
 </div>
 
+
 <!-- ═══════════════ ACTIVITY ═══════════════ -->
 
 ### `06` ── ACTIVITY RECORD
 
 <div align="center">
 
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Calendar"/>
+
+<br>
+
 <img width="90%" src="https://streak-stats.demolab.com/?user=jiekam&hide_border=true&background=0D1117&ring=EF4444&fire=F87171&currStreakLabel=F87171&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
 
-<br><br>
+<br>
 
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jiekam&theme=github_dark" />
 
 </div>
+
 
 <!-- ═══════════════ TERMINAL ═══════════════ -->
 
