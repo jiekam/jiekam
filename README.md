@@ -3,16 +3,16 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:080810,50:24134F,100:8B5CF6&text=EKA.exe&fontSize=80&fontColor=E9D5FF&stroke=A78BFA&strokeWidth=1&animation=fadeIn&fontAlignY=48&desc=PLAYER%20PROFILE%20%2F%2F%20SYSTEM%20ONLINE&descAlignY=72&descSize=13"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:080810,50:3B0A12,100:991B1B&text=EKA.exe&fontSize=80&fontColor=FFE4E6&stroke=F87171&strokeWidth=1&animation=fadeIn&fontAlignY=48&desc=PLAYER%20PROFILE%20%2F%2F%20SYSTEM%20ONLINE&descAlignY=72&descSize=13"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=500&lines=%3E+Initializing+player+profile...;%3E+Loading+developer+modules...;%3E+Reality+is+programmable.;%3E+Welcome+to+my+world." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&width=500&lines=%3E+Initializing+player+profile...;%3E+Loading+developer+modules...;%3E+Reality+is+programmable.;%3E+Welcome+to+my+world." />
 
 <br>
 
 <img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FFAA?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/CLASS-DEVELOPER-A78BFA?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/REGION-INDONESIA-38BDF8?style=flat-square&labelColor=0D1117"/>
-<img src="https://komarev.com/ghpvc/?username=jiekam&color=8B5CF6&style=flat-square&label=VISITORS"/>
+<img src="https://img.shields.io/badge/CLASS-DEVELOPER-F87171?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/REGION-INDONESIA-FBBF24?style=flat-square&labelColor=0D1117"/>
+<img src="https://komarev.com/ghpvc/?username=jiekam&color=991B1B&style=flat-square&label=VISITORS"/>
 
 </div>
 
@@ -22,7 +22,7 @@
 
 <br>
 
-<img src="./excalibur.gif" width="100%" alt="Anime Profile Banner"/>
+<img src="./assets/banner.gif" width="100%" alt="Anime Profile Banner"/>
 
 <sub>「 現実はプログラムできる 」 — Reality is programmable.</sub>
 
@@ -40,7 +40,7 @@
 
 ### 👾 EKA // エカ
 
-```yaml
+<pre>
 Username: jiekam
 Class: Developer
 Subclass: Game Developer
@@ -48,26 +48,26 @@ Origin: Indonesia
 Guild: Independent
 Status: Active
 Mode: Creating & Learning
-```
+</pre>
 
-**Character Description**
+<b>Character Description</b>
 
-A developer exploring the intersection of
+<p>A developer exploring the intersection of
 software engineering, interactive worlds,
-and creative technology.
+and creative technology.</p>
 
-I write code, build systems, experiment
+<p>I write code, build systems, experiment
 with ideas, and occasionally break things
-just to understand how they work.
+just to understand how they work.</p>
 
 </td>
 <td width="50%" align="center" valign="middle">
 
-<img src="./excalibur.gif" width="100%" />
+<img src="./assets/character.gif" width="100%" />
 
 <br><br>
 
-<img src="https://img.shields.io/badge/MAIN_QUEST-CREATE_SOMETHING_COOL-8B5CF6?style=for-the-badge&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/MAIN_QUEST-CREATE_SOMETHING_COOL-991B1B?style=for-the-badge&labelColor=0D1117"/>
 
 <br>
 
@@ -87,9 +87,9 @@ just to understand how they work.
 <tr>
 <td align="center" width="33%">
 
-**⚔️ Main Weapons**
+<b>⚔️ Main Weapons</b>
 
-<br>
+<br><br>
 
 <img src="https://skillicons.dev/icons?i=js,php,cs&theme=dark" />
 
@@ -100,9 +100,9 @@ just to understand how they work.
 </td>
 <td align="center" width="33%">
 
-**🛡️ Utility Gear**
+<b>🛡️ Utility Gear</b>
 
-<br>
+<br><br>
 
 <img src="https://skillicons.dev/icons?i=html,css,mysql&theme=dark" />
 
@@ -113,9 +113,9 @@ just to understand how they work.
 </td>
 <td align="center" width="33%">
 
-**🔮 Special Abilities**
+<b>🔮 Special Abilities</b>
 
-<br>
+<br><br>
 
 <img src="https://skillicons.dev/icons?i=unity,ae&theme=dark" />
 
@@ -128,9 +128,9 @@ just to understand how they work.
 <tr>
 <td colspan="3" align="center">
 
-**🖥️ Development Environment**
+<b>🖥️ Development Environment</b>
 
-<br>
+<br><br>
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,windows&theme=dark" />
 
@@ -158,15 +158,13 @@ just to understand how they work.
 
 <div align="center">
 
-<!-- Replace excalibur.gif with your own artwork files -->
-
 <table>
 <tr>
-<td width="72%" align="center">
-<img src="./excalibur.gif" width="100%" alt="Main Artwork"/>
+<td width="75%" align="center">
+<img src="./assets/artwork-main.gif" width="100%" alt="Main Artwork"/>
 </td>
-<td width="28%" align="center">
-<img src="./excalibur.gif" width="100%" alt="Side Artwork"/>
+<td width="25%" align="center">
+<img src="./assets/artwork-side.gif" width="100%" alt="Side Artwork"/>
 </td>
 </tr>
 </table>
@@ -181,15 +179,9 @@ just to understand how they work.
 
 <div align="center">
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/cards/overview.dark.svg"/>
-<img src="./assets/cards/overview.light.svg" width="100%" alt="Player Statistics"/>
-</picture>
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=jiekam&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F87171&icon_color=EF4444&text_color=E6EDF3&ring_color=991B1B" />
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/cards/languages.dark.svg"/>
-<img src="./assets/cards/languages.light.svg" width="100%" alt="Language Statistics"/>
-</picture>
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=jiekam&layout=compact&hide_border=true&bg_color=0D1117&title_color=F87171&text_color=E6EDF3" />
 
 </div>
 
@@ -199,20 +191,9 @@ just to understand how they work.
 
 <div align="center">
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/cards/contributions.dark.svg"/>
-<img src="./assets/cards/contributions.light.svg" width="100%" alt="3D Contribution Calendar"/>
-</picture>
+<img width="90%" src="https://streak-stats.demolab.com/?user=jiekam&hide_border=true&background=0D1117&ring=EF4444&fire=F87171&currStreakLabel=F87171&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/cards/rhythm.dark.svg"/>
-<img src="./assets/cards/rhythm.light.svg" width="100%" alt="Activity Rhythm"/>
-</picture>
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="./assets/cards/momentum.dark.svg"/>
-<img src="./assets/cards/momentum.light.svg" width="100%" alt="Activity Momentum"/>
-</picture>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jiekam&theme=github_dark" />
 
 </div>
 
@@ -252,8 +233,8 @@ eka@overdrive:~$ _
 
 <br><br>
 
-<img src="https://img.shields.io/badge/SESSION-END-8B5CF6?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/SESSION-END-991B1B?style=flat-square&labelColor=0D1117"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080810,50:24134F,100:8B5CF6"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080810,50:3B0A12,100:991B1B"/>
 
 </div>
