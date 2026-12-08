@@ -1,43 +1,103 @@
-# 👋 Hi, I'm Eka
 
 <div align="center">
-  <img src="excalibur.gif" width="60%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:302B63,100:6D28D9&height=220&section=header&text=EKA.&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%2F%20Creator%20%2F%20Explorer&descAlignY=60&descSize=15" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&pause=1500&color=A78BFA&center=true&vCenter=true&width=480&lines=Building+things+with+code.;Exploring+the+world+of+game+development.;Always+learning%2C+always+creating." />
+
+<br>
+
+![](https://komarev.com/ghpvc/?username=jiekam&style=for-the-badge&color=6d28d9&label=PROFILE+VIEWS)
+
 </div>
 
-#### 🌌🐾 | I'm currently a student at SMK focusing on full-stack development.  
-I have expertise in JavaScript and PHP, using MySQL as my preferred database system.  
-I'm also passionate about the game development industry, with solid experience in C# and Unity.
+## ◈ About Me
 
----
+I'm **Eka**, a developer from Indonesia with an interest in
+software engineering, interactive experiences, and game development.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-  <br>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="After Effects" />
-  <br><br>
-  <p>I am currently developing an indie game and looking to expand the team.
-If you have specialized skills in Unity, feel free to join us — we are open for recruitment!</p>
-  <a href="" target="_blank">
-    <img src="https://img.shields.io/discord/your-server-id?label=Join%20GameDev%20Discord&style=for-the-badge&logo=discord" alt="Discord" />
-  </a>
-</p>
-<div align="center"><img src="https://github.com/AjiEkaM/AjiEkaM/blob/main/assets/status%20on.gif" width="150"></div>
+I enjoy turning ideas into functional digital experiences,
+exploring new technologies, and experimenting with things
+beyond conventional development.
+
+```javascript
+const eka = {
+    role: "Developer & Creative Technologist",
+    interests: [
+        "Full-Stack Development",
+        "Game Development",
+        "Software Engineering",
+        "Creative Technology"
+    ],
+    currently: "Learning, experimenting, and building.",
+    philosophy: "Curiosity drives creation."
+};
+```
+
+## ◈ Technology Stack
+
+<div align="center">
+
+**LANGUAGES**
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=js,php,cs,html,css&theme=dark" />
 
 <br><br>
 
----
+**DATABASE & DEVELOPMENT**
 
-<div align="center"><p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jiekam&theme=dark" alt="AjiEkaM" /></p></div>
-<div align="center"><p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jiekam&show_icons=true&locale=en&theme=dark" alt="AjiEkaM" /></p></div>
+<br>
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=dark" />
+
+<br><br>
+
+**GAME DEVELOPMENT & CREATIVE TOOLS**
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=unity,ae&theme=dark" />
+
+</div>
+
+## ◈ Current Focus
+
+- Building functional and immersive digital experiences.
+- Exploring modern full-stack development.
+- Experimenting with game mechanics and interactive systems.
+- Improving my understanding of software architecture.
+- Turning random ideas into actual projects.
+
+## ◈ GitHub Activity
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jiekam&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9" />
+<img width="49%" src="https://streak-stats.demolab.com?user=jiekam&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+
+<br><br>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=jiekam&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" />
+
+</div>
 
 ---
 
 <div align="center">
 
-![GitHub Snake Contribution](https://raw.githubusercontent.com/MayMeow/MayMeow/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
-![GitHub Snake Contribution](https://raw.githubusercontent.com/MayMeow/MayMeow/output/github-contribution-grid-snake.svg#gh-light-mode-only)
+### Beyond the Code.
+
+*Every project starts with curiosity.*  
+*Every mistake is another opportunity to learn.*
+
+<br>
+
+**Imagine. Build. Iterate.**
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:302B63,100:6D28D9&height=100&section=footer" width="100%" />
 
 </div>
