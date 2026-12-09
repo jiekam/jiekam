@@ -1,30 +1,20 @@
-
-<!-- ═══════════════ HEADER ═══════════════ -->
-
+<!-- ==================== HEADER ==================== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:080810,50:3B0A12,100:991B1B&text=EKA.exe&fontSize=80&fontColor=FFE4E6&stroke=F87171&strokeWidth=1&animation=fadeIn&fontAlignY=48&desc=PLAYER%20PROFILE%20%2F%2F%20SYSTEM%20ONLINE&descAlignY=72&descSize=13"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:080810,50:3B0A12,100:991B1B&text=EKA.exe&fontSize=80&fontColor=FFE4E6&stroke=F87171&strokeWidth=1&animation=fadeIn&fontAlignY=48&desc=PLAYER%20PROFILE%20%2F%2F%20SYSTEM%20ONLINE&descAlignY=72&descSize=13" alt="EKA.exe"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&width=500&lines=%3E+Initializing+player+profile...;%3E+Loading+developer+modules...;%3E+Reality+is+programmable.;%3E+Welcome+to+my+world." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&width=500&lines=%3E+Initializing+player+profile...;%3E+Loading+developer+modules...;%3E+Reality+is+programmable.;%3E+Welcome+to+my+world." alt="Welcome"/>
 
 <br>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FFAA?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/CLASS-DEVELOPER-F87171?style=flat-square&labelColor=0D1117"/>
-<img src="https://img.shields.io/badge/REGION-INDONESIA-FBBF24?style=flat-square&labelColor=0D1117"/>
-<img src="https://komarev.com/ghpvc/?username=jiekam&color=991B1B&style=flat-square&label=VISITORS"/>
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-EF4444?style=flat-square&labelColor=0D1117" alt="System online"/>
+<img src="https://img.shields.io/badge/CLASS-DEVELOPER-F87171?style=flat-square&labelColor=0D1117" alt="Developer"/>
+<img src="https://img.shields.io/badge/REGION-INDONESIA-B91C1C?style=flat-square&labelColor=0D1117" alt="Indonesia"/>
+<img src="https://komarev.com/ghpvc/?username=jiekam&color=991B1B&style=flat-square&label=VISITORS" alt="Visitors"/>
 
-</div>
-
-<!-- ═══════════════ ANIME BANNER ═══════════════ -->
-
-<div align="center">
-
-<br>
+<br><br>
 
 <img src="./makima1.gif" width="100%" alt="Makima Banner"/>
-
-<br>
 
 <sub>「 現実はプログラムできる 」 — Reality is programmable.</sub>
 
@@ -32,16 +22,14 @@
 
 ---
 
-<!-- ═══════════════ PLAYER PROFILE ═══════════════ -->
+<!-- ==================== PLAYER PROFILE ==================== -->
 
 ### `01` ── PLAYER INFORMATION
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
 <h3>👾 EKA // エカ</h3>
-
 <pre>
 Username: jiekam
 Class: Developer
@@ -49,102 +37,55 @@ Subclass: Game Developer
 Origin: Indonesia
 Guild: Independent
 Status: Active
-Mode: Creating & Learning
+Mode: Creating &amp; Learning
 </pre>
-
 <b>Character Description</b>
-
-<p>A developer exploring the intersection of
-software engineering, interactive worlds,
-and creative technology.</p>
-
-<p>I write code, build systems, experiment
-with ideas, and occasionally break things
-just to understand how they work.</p>
-
+<p>A developer exploring the intersection of software engineering, interactive worlds, and creative technology.</p>
+<p>I write code, build systems, experiment with ideas, and occasionally break things just to understand how they work.</p>
 </td>
 <td width="50%" align="center" valign="middle">
-
-<!-- CHARACTER GIF SLOT -->
-
 <img src="./excalibur.gif" width="100%" alt="Character Showcase"/>
-
 <br><br>
-
-<img src="https://img.shields.io/badge/MAIN_QUEST-CREATE_SOMETHING_COOL-991B1B?style=for-the-badge&labelColor=0D1117"/>
-
+<img src="https://img.shields.io/badge/MAIN_QUEST-CREATE_SOMETHING_COOL-991B1B?style=for-the-badge&labelColor=0D1117" alt="Main quest"/>
 <br>
-
 <sub>✦ Curiosity is my passive skill.</sub>
-
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════ EQUIPMENT ═══════════════ -->
+<!-- ==================== EQUIPMENT ==================== -->
 
 ### `02` ── EQUIPMENT & SKILL TREE
 
 <div align="center">
-
 <table>
 <tr>
 <td align="center" width="33%">
-
-<b>⚔️ Main Weapons</b>
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=js,php,cs&theme=dark" />
-
-<br>
-
+<b>⚔️ Main Weapons</b><br><br>
+<img src="https://skillicons.dev/icons?i=js,php,cs&theme=dark" alt="JavaScript, PHP, C#"/><br>
 <sub>Programming Languages</sub>
-
 </td>
 <td align="center" width="33%">
-
-<b>🛡️ Utility Gear</b>
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=html,css,mysql&theme=dark" />
-
-<br>
-
-<sub>Web & Database</sub>
-
+<b>🛡️ Utility Gear</b><br><br>
+<img src="https://skillicons.dev/icons?i=html,css,mysql&theme=dark" alt="HTML, CSS, MySQL"/><br>
+<sub>Web &amp; Database</sub>
 </td>
 <td align="center" width="33%">
-
-<b>🔮 Special Abilities</b>
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=unity,ae&theme=dark" />
-
-<br>
-
-<sub>Game & Creative Tools</sub>
-
+<b>🔮 Special Abilities</b><br><br>
+<img src="https://skillicons.dev/icons?i=unity,ae&theme=dark" alt="Unity, After Effects"/><br>
+<sub>Game &amp; Creative Tools</sub>
 </td>
 </tr>
 <tr>
 <td colspan="3" align="center">
-
-<b>🖥️ Development Environment</b>
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,windows&theme=dark" />
-
+<b>🖥️ Development Environment</b><br><br>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,windows&theme=dark" alt="Development tools"/>
 </td>
 </tr>
 </table>
-
 </div>
 
-<!-- ═══════════════ QUEST LOG ═══════════════ -->
+<!-- ==================== QUEST LOG ==================== -->
 
 ### `03` ── QUEST LOG
 
@@ -156,8 +97,7 @@ just to understand how they work.</p>
 | Creative Experiments | Side Quest | `ACTIVE` |
 | Mastering Everything | Hidden Quest | `∞` |
 
-
-<!-- ═══════════════ MEDIA SHOWCASE ═══════════════ -->
+<!-- ==================== MEDIA SHOWCASE ==================== -->
 
 ### `04` ── MEDIA SHOWCASE
 
@@ -173,40 +113,35 @@ just to understand how they work.</p>
 
 </div>
 
-
-<!-- ═══════════════ STATISTICS ═══════════════ -->
+<!-- ==================== STATISTICS ==================== -->
 
 ### `05` ── PLAYER STATISTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=jiekam&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F87171&icon_color=EF4444&text_color=E6EDF3&ring_color=991B1B" />
-
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=jiekam&layout=compact&hide_border=true&bg_color=0D1117&title_color=F87171&text_color=E6EDF3" />
+<img src="./assets/dashboard/overview.dark.svg" width="100%" alt="Overview"/>
+<img src="./assets/dashboard/languages.dark.svg" width="100%" alt="Language treemap"/>
+<img src="./assets/dashboard/repositories.dark.svg" width="100%" alt="Repository ranking"/>
+<img src="./assets/dashboard/portfolio.dark.svg" width="100%" alt="Repository timeline"/>
 
 </div>
 
-
-<!-- ═══════════════ ACTIVITY ═══════════════ -->
+<!-- ==================== ACTIVITY ==================== -->
 
 ### `06` ── ACTIVITY RECORD
 
 <div align="center">
 
-<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Calendar"/>
-
-<br>
-
-<img width="90%" src="https://streak-stats.demolab.com/?user=jiekam&hide_border=true&background=0D1117&ring=EF4444&fire=F87171&currStreakLabel=F87171&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
-
-<br>
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jiekam&theme=github_dark" />
+<img src="./assets/dashboard/contributions.dark.svg" width="100%" alt="3D contribution calendar and streaks"/>
+<img src="./assets/dashboard/momentum.dark.svg" width="100%" alt="Contribution momentum"/>
+<img src="./assets/dashboard/lifetime.dark.svg" width="100%" alt="Lifetime contribution history"/>
+<img src="./assets/dashboard/composition.dark.svg" width="100%" alt="Contribution composition"/>
+<img src="./assets/dashboard/rhythm.dark.svg" width="100%" alt="Activity rhythm"/>
+<img src="./assets/dashboard/cadence.dark.svg" width="100%" alt="Coding cadence"/>
 
 </div>
 
-
-<!-- ═══════════════ TERMINAL ═══════════════ -->
+<!-- ==================== TERMINAL ==================== -->
 
 ### `07` ── TERMINAL
 
@@ -224,7 +159,7 @@ eka@overdrive:~$ sudo unlock_future
 eka@overdrive:~$ _
 ```
 
-<!-- ═══════════════ FOOTER ═══════════════ -->
+<!-- ==================== FOOTER ==================== -->
 
 <div align="center">
 
@@ -242,8 +177,8 @@ eka@overdrive:~$ _
 
 <br><br>
 
-<img src="https://img.shields.io/badge/SESSION-END-991B1B?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/SESSION-END-991B1B?style=flat-square&labelColor=0D1117" alt="Session end"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080810,50:3B0A12,100:991B1B"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080810,50:3B0A12,100:991B1B" alt="Footer"/>
 
 </div>
