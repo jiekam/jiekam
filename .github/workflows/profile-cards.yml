@@ -1,30 +1,108 @@
-
-name: Update Player Statistics
+name: Generate Crimson Profile Dashboard
 
 on:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/profile-cards.yml'
   schedule:
-    - cron: '0 0 * * *'
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: crimson-profile-dashboard
+  cancel-in-progress: false
+
 jobs:
-  cards:
+  dashboard:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v5
 
-      - uses: seijikohara/profile-cards-action@v1
+      - name: Generate all ten profile cards
+        uses: seijikohara/profile-cards-action@v1.17.2
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: jiekam
-          cards: overview,languages,contributions,rhythm,momentum
-          output-dir: assets/cards
-          themes: light,dark
-          palette: purple
+          cards: overview,momentum,contributions,lifetime,composition,rhythm,cadence,repositories,portfolio,languages
+          output-dir: assets/dashboard
+          themes: dark
+          palette: orange
           layout: split
-          commit: true
+          language-limit: 10
+          legend: scale
+          commit: false
+
+      - name: Apply Crimson palette and validate SVG files
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import colorsys
+          import re
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+
+          root = Path('assets/dashboard')
+          cards = 'overview momentum contributions lifetime composition rhythm cadence repositories portfolio languages'.split()
+          paths = [root / f'{card}.dark.svg' for card in cards]
+          # Match hex colors only; do not modify fragment links or font data.
+          token = re.compile(r'(?<![\w(])#([0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{4}|[0-9a-fA-F]{3})(?![\w-])')
+          paint_attr = re.compile(r'\b(?:fill|stroke|color|stop-color|flood-color|lighting-color|style)\s*=\s*([\"\'])(.*?)\1', re.S)
+          style_block = re.compile(r'(<style\b[^>]*>)(.*?)(</style>)', re.S | re.I)
+          neutral = {'0d1117', '010409', '161b22', '21262d', '30363d', '484f58', '6e7681', '8b949e', 'c9d1d9', 'e6edf3', 'f0f6fc', '151b23', '1f242c', '252b33', '9198a1', '3d444d'}
+
+          def crimson(m):
+              s = m.group(1).lower()
+              if len(s) in (3, 4):
+                  s = ''.join(c * 2 for c in s)
+              rgb, alpha = s[:6], s[6:]
+              if rgb in neutral:
+                  return m.group(0)
+              r, g, b = [int(rgb[i:i+2], 16) / 255 for i in (0, 2, 4)]
+              h, l, sat = colorsys.rgb_to_hls(r, g, b)
+              if sat < 0.16:
+                  return m.group(0)
+              # Retain lightness ordering and subtle warm-red hue variation.
+              hue = (0.99 + 0.055 * h) % 1.0
+              sat = min(0.86, max(0.40, sat))
+              red = colorsys.hls_to_rgb(hue, l, sat)
+              return '#' + ''.join(f'{round(c*255):02x}' for c in red) + alpha
+
+          def recolor_attr(m):
+              quote = m.group(1)
+              value = m.group(2)
+              start = m.group(0).index(quote)
+              return m.group(0)[:start+1] + token.sub(crimson, value) + quote
+
+          def recolor_style(m):
+              # Keep CSS selectors and url(#fragment) references intact.
+              css = re.sub(r'(:\s*)([^;{}]+)', lambda x: x.group(1) + token.sub(crimson, x.group(2)), m.group(2))
+              return m.group(1) + css + m.group(3)
+
+          for path in paths:
+              if not path.is_file():
+                  raise SystemExit(f'Missing generated card: {path}')
+              original = path.read_text(encoding='utf-8')
+              text = paint_attr.sub(recolor_attr, original)
+              text = style_block.sub(recolor_style, text)
+              ET.fromstring(text)
+              path.write_text(text, encoding='utf-8')
+              print(f'Validated {path}')
+          PY
+
+      - name: Commit and push dashboard
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/dashboard/
+          if git diff --cached --quiet; then
+            echo 'No dashboard changes.'
+            exit 0
+          fi
+          git commit -m 'chore(profile): refresh crimson dashboard [skip ci]'
+          git pull --rebase origin main
+          git push origin HEAD:main
